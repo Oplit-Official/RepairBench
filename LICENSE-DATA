@@ -1,7 +1,7 @@
 The RepairBench data (data/, key/, prompts/, docs/) is licensed under the Creative Commons Attribution 4.0
 International licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
 
-Copyright (c) 2026 Anonymous authors.
+Copyright (c) 2026 Oplit.
 
 The ten instances in data/instances/ are built on FJSPLib instances (Behnke and Geiger 2012). The jobs, operations,
 eligible machines and processing times come from these FJSPLib files:
@@ -13,7 +13,8 @@ eligible machines and processing times come from these FJSPLib files:
 The reference schedule S* of each instance comes from the supplement of: Andre Albrecht, Enzo Morosini Frazzon,
 Leandro C. Coelho and Bruno Vieira (2026), "Agent-written heuristics versus commercial solvers on unsolved job-shop
 benchmark instances", arXiv:2611.17682. The disrupted schedules, the frozen operations and the reference makespans
-are built from these schedules. They are used and redistributed here with the permission of the authors.
+are built from these schedules. They are used and redistributed here with the written permission of the authors (e-mail of Andre Albrecht,
+9 December 2026). Their supplement repository has no licence file.
 
 FJSPLib is distributed under this licence:
 
